@@ -12,6 +12,10 @@ Welcome to the AI wiki!
 * Exa: Topic Modeling - Many Document with text from newspaper , no labeling  Out job us to group there 
 
 
+
+
+Probabilistic Model - Set of probability distribution 
+
 # What is the difference between supervised and unsupervised learning?
 * Supervised learning and Unsupervised learning are machine learning tasks. ... 
 * Unsupervised learning is where you only have input data and no corresponding output variables.
