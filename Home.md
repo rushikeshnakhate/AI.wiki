@@ -13,7 +13,6 @@ Welcome to the AI wiki!
 
 
 
-
 Probabilistic Model - Set of probability distribution 
 
 # What is the difference between supervised and unsupervised learning?
@@ -28,3 +27,16 @@ Probabilistic Model - Set of probability distribution
 * Block 2. Build Model - We define model  to get to goal 
 * Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3 .
 * Block 4. predict and Explore -Goal - What we want to do 
+
+
+
+
+
+# Gaussian Distribution Multivariate 
+
+
+
+
+# Block 2 - Probabilistic Model 
+* is set of probability distribution p(x|@) on data 
+* We Pick up distributions family 
