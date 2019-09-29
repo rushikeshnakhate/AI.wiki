@@ -24,7 +24,7 @@ Probabilistic Model - Set of probability distribution
 
 # Data Modeling 
 
-Block 1. Data 
-Block 2. Build Model - We define model  to get to goal 
-Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3 .
-Block 4. predict and Explore -Goal - What we want to do 
+* Block 1. Data 
+* Block 2. Build Model - We define model  to get to goal 
+* Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3 .
+* Block 4. predict and Explore -Goal - What we want to do 
