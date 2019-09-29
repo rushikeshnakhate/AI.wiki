@@ -8,7 +8,7 @@ Welcome to the AI wiki!
 
 # Unsupervised Learning 
 * Unsupervised learning is a type of self-organized Hebbian learning that helps find previously unknown patterns in data set without pre-existing labels. It is also known as self-organization and allows modeling probability densities of given inputs.
-* Goal - Uncover structure in Data
+* Goal - Uncover structure in Data - structure underline data
 * Exa: Topic Modeling - Many Document with text from newspaper , no labeling  Out job us to group there 
 
 
@@ -20,3 +20,11 @@ Probabilistic Model - Set of probability distribution
 * Supervised learning and Unsupervised learning are machine learning tasks. ... 
 * Unsupervised learning is where you only have input data and no corresponding output variables.
 * Training dataset: A set of examples used for learning, where the target value is known.
+
+
+# Data Modeling 
+
+Block 1. Data 
+Block 2. Build Model - We define model  to get to goal 
+Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3 .
+Block 4. predict and Explore -Goal - What we want to do 
