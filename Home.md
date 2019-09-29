@@ -25,7 +25,7 @@ Probabilistic Model - Set of probability distribution
 
 * Block 1. Data 
 * Block 2. Build Model - We define model  to get to goal 
-* Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3 .
+* Block 3. Infer Hidden Variable - Algorithm - model have unknown params called block -3- Define objective function 
 * Block 4. predict and Explore -Goal - What we want to do 
 
 
@@ -40,3 +40,9 @@ Probabilistic Model - Set of probability distribution
 # Block 2 - Probabilistic Model 
 * is set of probability distribution p(x|@) on data 
 * We Pick up distributions family 
+
+
+# Block-3 - Maximum Likelihood Estimation
+* How do we learn parameters of model
+
+
