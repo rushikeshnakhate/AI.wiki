@@ -46,3 +46,7 @@ Probabilistic Model - Set of probability distribution
 * How do we learn parameters of model
 
 
+
+
+* Linear Regression
+Example Education ,  Seniority and Income 
