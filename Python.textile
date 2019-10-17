@@ -281,3 +281,22 @@ newarr = a[np.array([3,2,1])]
 
 **What is negative Index?**
 with negative index you can access element form right to left .
+
+
+
+
+**Given below array ,find  sum of row ??**
+b = np.array([[5, 5],[4, 5],[16, 4]])
+arr= b.sum(-1)
+print(arr)
+
+Note:-1 and 1 return correct output, please check what is difference when -1,1 is used .
+
+
+
+
+**Given below array ,find  row with sum more than 10  ??**
+b = np.array([[5, 5],[4, 5],[16, 4]])
+sum= b.sum(-1)
+print(b[sum%10==0])
+
