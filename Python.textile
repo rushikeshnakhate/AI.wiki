@@ -258,5 +258,20 @@ print(arr)
 means - [10 9 8 7 6 .....]
 a = np.arange(10, 1, -2)
 
+ [10  8  6  4  2]
 
 
+
+
+
+**How indexes are specified in np.array method?**
+newarr = a[np.array([1])]
+print(newarr) 
+8 
+
+newarr = a[np.array([0])] 
+print(newarr)
+10
+
+newarr = a[np.array([3,2,1])]
+ [4 6 8]
