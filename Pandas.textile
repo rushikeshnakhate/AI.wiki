@@ -16,6 +16,10 @@ nrows=1 ,
 index_col='PasengerId')
 
 
+
+Note: nrows  means number of rows to be selected from csv files to panda 
+
+
 ***
 
 *  How to select desired columns from csv to pandas
