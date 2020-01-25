@@ -39,5 +39,12 @@ usecols=col_to_use)
 
 We can use pickle to save .
     df.to_pickle('data_frame.pickle')
-    df.to_clipboard('data_frame.pickle')
+    df.from_pickle('data_frame.pickle')
+
+
+***
+
+Some UseFul Utilities 
+pd.unique(df['ColumnName']) - gives unique values from ColumnName
+
 
