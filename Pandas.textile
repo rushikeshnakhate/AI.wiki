@@ -44,7 +44,9 @@ We can use pickle to save .
 
 ***
 
-Some UseFul Utilities 
+* Some UseFul Utilities 
+
+
 pd.unique(df['ColumnName'])               -> gives unique values for ColumnName
 len(pd.unique(df['ColumnName']))          -> gives countof unique values for ColumnName
 
