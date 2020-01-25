@@ -33,3 +33,11 @@ usecols=col_to_use)
 
 
 ***
+
+
+*  How can  we save pandas data temporary  ?
+
+We can use pickle to save .
+    df.to_pickle('data_frame.pickle')
+    df.to_clipboard('data_frame.pickle')
+
