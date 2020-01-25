@@ -1,0 +1,8 @@
+
+* How to get Current path in Python 
+
+import os 
+cur_path = os.path.dirname(os.path.realpath(__file__))
+csv_path = cur_path + "\\data\\" + "train.csv"
+
+
