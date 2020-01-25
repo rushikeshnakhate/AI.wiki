@@ -1,8 +1,35 @@
 
-* How to get Current path in Python 
+*   How to get Current path in Python 
 
 import os 
 cur_path = os.path.dirname(os.path.realpath(__file__))
 csv_path = cur_path + "\\data\\" + "train.csv"
 
 
+***
+
+*  How to use csv column as Index  
+
+which means PasengerId from csv file would be used as index and if its not present in csv then error from python 
+pd.read_csv(csv_file ,
+nrows=1 , 
+index_col='PasengerId')
+
+
+***
+
+*  How to select desired columns from csv to pandas
+
+df = pd.read_csv(csv_path, nrows=1, index_col='PassengerId', usecols=['PassengerId','Embarked','Column1'])
+Please note: Mandatory to put index column in usecols 
+
+alternatively 
+col_to_use = ['PassengerId','Embarked','Column1']
+df = pd.read_csv(csv_path, 
+nrows=1, 
+index_col='PassengerId', 
+usecols=col_to_use)
+
+
+
+***
