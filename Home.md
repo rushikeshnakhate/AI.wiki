@@ -50,3 +50,9 @@ Probabilistic Model - Set of probability distribution
 
 * Linear Regression
 Example Education ,  Seniority and Income 
+
+
+
+
+* Logistic regresssion 
+https://towardsdatascience.com/logistic-regression-using-python-sklearn-numpy-mnist-handwriting-recognition-matplotlib-a6b31e2b166a
